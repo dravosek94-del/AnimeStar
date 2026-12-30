@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: animestar
+    runtime: node
+    plan: free
+    rootDir: AnimeStar-phase2
+    buildCommand: npm ci
+    startCommand: npm run bootstrap && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_FILE
+        value: ./data/animestar.sqlite
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ROOT_EMAIL
+        sync: false
+      - key: ROOT_PASSWORD
+        sync: false
+      - key: APP_BASE_URL
+        sync: false
+      - key: LICENSED_STREAM_HOSTS
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: 587
+      - key: SMTP_SECURE
+        value: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: MAIL_FROM
+        sync: false

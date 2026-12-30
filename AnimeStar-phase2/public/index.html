@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <title>AnimeStar — смотреть аниме на одном экране</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090611;--panel:#11101b;--panel-2:#171522;--line:#2b273b;--muted:#aaa5b8;--text:#f8f6ff;--violet:#9f7aea;--violet-2:#7451d6;--pink:#ef8ac3;--green:#68d391}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 8%,rgba(139,92,246,.16),transparent 24rem),var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button,a{transition:.18s ease}button{border:0}a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(255,255,255,.06);background:rgba(9,6,17,.82);backdrop-filter:blur(16px)}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:850}.brand-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,#bda0ff,#7257d9);box-shadow:0 8px 25px rgba(145,108,232,.25)}.nav-links{display:flex;align-items:center;gap:24px;color:#c9c5d4;font-size:14px}.nav-links a:hover{color:white}.nav-actions{display:flex;gap:8px}.btn{min-height:44px;padding:10px 16px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:750;color:white;cursor:pointer}.btn-primary{background:linear-gradient(135deg,var(--violet),var(--violet-2));box-shadow:0 10px 30px rgba(116,81,214,.22)}.btn-primary:hover{transform:translateY(-1px);filter:brightness(1.08)}.btn-secondary{background:#1b1828;border:1px solid var(--line)}.btn-secondary:hover{background:#242134}.btn-danger{background:#7d3046}.btn-small{min-height:38px;padding:8px 12px;font-size:14px}.hero{min-height:510px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:54px 0}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(186,151,255,.24);background:rgba(159,122,234,.08);border-radius:99px;padding:7px 12px;color:#d9c9ff;font-size:13px;font-weight:700}.hero h1{max-width:720px;margin:20px 0 14px;font-size:clamp(46px,7vw,78px);line-height:.98;letter-spacing:-4px}.gradient-text{background:linear-gradient(90deg,#fff 15%,#c4a9ff 55%,#ef9fd1);background-clip:text;-webkit-background-clip:text;color:transparent}.hero-copy{max-width:600px;color:#bbb7c7;font-size:18px}.hero-buttons{display:flex;gap:10px;margin-top:28px}.hero-art{position:relative;height:390px}.hero-card{position:absolute;border:1px solid rgba(255,255,255,.09);border-radius:20px;background:linear-gradient(145deg,#201938,#11101b);box-shadow:0 24px 60px rgba(0,0,0,.38);overflow:hidden}.hero-card.main{inset:38px 10px 10px 35px}.poster-fake{height:100%;background:linear-gradient(180deg,transparent 45%,rgba(8,5,14,.96)),radial-gradient(circle at 68% 28%,#e8b0dd 0 7%,transparent 8%),linear-gradient(135deg,#6a3c8e,#1a1632 58%,#07070c)}.poster-fake:after{content:"ANIME\\A STAR";white-space:pre;position:absolute;left:24px;bottom:24px;font-size:28px;font-weight:900;letter-spacing:3px}.hero-card.float{width:170px;height:74px;right:-12px;top:0;padding:15px;display:flex;align-items:center;gap:10px}.mini-avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#f1a1d2,#7359be)}.float-lines{flex:1}.float-lines i{display:block;height:7px;border-radius:99px;background:#817895;margin:7px 0}.float-lines i:last-child{width:70%}.status-card{position:absolute;left:-8px;bottom:-12px;width:210px;padding:14px}.status-card strong{display:block;font-size:22px}.status-card span{color:var(--green);font-size:13px}.section{padding:52px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:18px}.section-head h2{margin:0;font-size:32px;letter-spacing:-1px}.section-head p{margin:5px 0 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.catalog-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{border:1px solid var(--line);border-radius:16px;background:rgba(17,16,27,.92);overflow:hidden}.catalog-card{min-height:390px}.poster{height:225px;overflow:hidden;background:#1b1729}.poster img{width:100%;height:100%;object-fit:cover}.card-body{padding:16px}.card h3{margin:0 0 7px;font-size:18px}.meta{color:#aaa5b8;font-size:13px}.description{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:#bbb7c7;font-size:14px}.panel{border:1px solid var(--line);border-radius:18px;background:rgba(17,16,27,.86);padding:22px;margin-bottom:18px}.auth-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:grid;gap:7px;margin:10px 0}.field label{font-size:13px;color:#bbb7c7}.field input,.field select,.search-field input,.search-field select,textarea{width:100%;border:1px solid #39334c;border-radius:10px;background:#0d0b15;color:white;padding:12px;outline:none}.field input:focus,.field select:focus,textarea:focus,.search-field input:focus{border-color:#9573df;box-shadow:0 0 0 3px rgba(149,115,223,.1)}.search-field{display:grid;grid-template-columns:1fr auto;gap:8px}.search-field input{width:auto}.muted{color:var(--muted)}.player-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(220px,.55fr);gap:14px}.player-wrap{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#05040a;border:1px solid var(--line)}.player-wrap video{width:100%;height:100%;object-fit:contain}.player-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px}.plan{position:relative;border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--panel)}.plan.featured{border-color:#9c7be8;background:linear-gradient(145deg,rgba(143,103,218,.15),rgba(17,16,27,.95))}.plan-price{font-size:38px;font-weight:850}.plan ul{padding-left:20px;color:#c7c2d1}.plan li{margin:8px 0}.comment-box{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.comment-list{display:grid;gap:8px;margin:8px 0}.comment{border-radius:9px;background:#171522;padding:9px;font-size:13px}.comment-meta{color:#918ba2;font-size:11px;margin-bottom:3px}.tag{display:inline-block;padding:4px 9px;border-radius:99px;background:#34264c;color:#decfff;font-size:12px}.tag.early{color:#f4d58a}.tag.green{color:#b6ecc8;background:#1e3a2d}.account-output{min-height:64px;white-space:pre-wrap;overflow-wrap:anywhere;background:#0c0a13;border:1px solid #2a2638;border-radius:12px;padding:14px;color:#cfcad8}.ad-slot{margin-top:10px;border:1px dashed #615773;border-radius:10px;padding:12px;text-align:center;color:#aaa4b8;font-size:13px}.hidden{display:none!important}.footer{border-top:1px solid rgba(255,255,255,.07);padding:28px 0 38px;color:#8e899a}.footer-inner{display:flex;justify-content:space-between;gap:20px}.toast{position:fixed;z-index:50;right:20px;bottom:20px;max-width:360px;border:1px solid var(--line);border-radius:12px;background:#171522;padding:14px 16px;box-shadow:0 20px 50px rgba(0,0,0,.4);transform:translateY(20px);opacity:0;pointer-events:none}.toast.show{transform:none;opacity:1}
+    @media(max-width:900px){.nav-links{display:none}.hero{grid-template-columns:1fr;padding-top:38px}.hero-art{display:none}.grid,.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.player-layout{grid-template-columns:1fr}.auth-grid{grid-template-columns:1fr}.hero h1{letter-spacing:-2px}}
+    @media(max-width:560px){.container{width:min(100% - 28px,1180px)}.nav-actions .btn-secondary{display:none}.hero{min-height:440px}.hero h1{font-size:47px}.hero-copy{font-size:16px}.hero-buttons{flex-direction:column}.grid,.catalog-grid,.plans{grid-template-columns:1fr}.section-head{align-items:start}.section-head h2{font-size:27px}.search-field{grid-template-columns:1fr}.search-field button{width:100%}.footer-inner{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <nav>
+        <a class="brand" href="#top"><span class="brand-mark">✦</span><span>AnimeStar</span></a>
+        <div class="nav-links"><a href="#catalog">Каталог</a><a href="#player">Плеер</a><a href="#plans">Тарифы</a></div>
+        <div class="nav-actions"><a class="btn btn-secondary btn-small" href="/admin.html">ROOT</a><a class="btn btn-primary btn-small" href="#account">Войти</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="container hero">
+      <div>
+        <span class="eyebrow">✦ Международная платформа аниме</span>
+        <h1><span class="gradient-text">Твой мир аниме</span></h1>
+        <p class="hero-copy">Откройте каталог, сохраняйте языковые предпочтения и следите за лицензированными премьерами в одном месте.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#catalog">Смотреть каталог →</a><a class="btn btn-secondary" href="#account">Создать аккаунт</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-card main"><div class="poster-fake"></div></div>
+        <div class="hero-card float"><div class="mini-avatar"></div><div class="float-lines"><i></i><i></i></div></div>
+        <div class="hero-card status-card"><strong>1080p</strong><span>Лицензированный HD</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head"><div><h2>Популярное сейчас</h2><p>Актуальные метаданные из AniList</p></div></div>
+        <div id="featuredCatalog" class="catalog-grid"><article class="card"><div class="card-body muted">Загрузка подборки…</div></article></div>
+
+        <div class="panel" style="margin-top:18px">
+          <div class="section-head"><div><h2>Поиск аниме</h2><p>Найти название и проверить доступные метаданные</p></div></div>
+          <form id="catalogSearch" class="search-field"><input name="q" placeholder="Например, Naruto" required><button class="btn btn-primary">Найти</button></form>
+          <div id="catalogResults" class="catalog-grid" style="margin-top:16px"></div>
+        </div>
+
+        <div class="section-head" style="margin-top:46px"><div><h2>Доступно для просмотра</h2><p>Только записи с подтверждёнными правами</p></div></div>
+        <div id="licensedCatalog" class="catalog-grid"><article class="card"><div class="card-body muted">Загрузка лицензированного каталога…</div></article></div>
+      </div>
+    </section>
+
+    <section class="section" id="player">
+      <div class="container">
+        <div class="section-head"><div><h2 id="playerTitle">Плеер AnimeStar</h2><p id="playerHint">Выберите доступную серию в каталоге</p></div></div>
+        <div class="player-layout">
+          <div class="player-wrap"><video id="videoPlayer" controls playsinline preload="metadata"></video></div>
+          <div class="panel player-controls" style="margin:0">
+            <div class="field" style="width:100%;margin:0"><label for="playbackQuality">Качество</label><select id="playbackQuality"><option value="480">480p</option><option value="1080">1080p</option></select></div>
+            <button id="closePlayer" class="btn btn-secondary hidden">Закрыть плеер</button>
+            <span id="qualityInfo" class="muted"></span>
+            <div id="freeAdSlot" class="ad-slot hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="account">
+      <div class="container">
+        <div class="section-head"><div><h2>Аккаунт</h2><p>Регистрация, вход и языковые настройки</p></div></div>
+        <div class="auth-grid">
+          <div class="panel">
+            <h3>Регистрация</h3>
+            <form id="register">
+              <div class="field"><label>Email</label><input name="email" type="email" placeholder="you@example.com" required></div>
+              <div class="field"><label>Пароль</label><input name="password" type="password" placeholder="Не менее 12 символов" minlength="12" required></div>
+              <button class="btn btn-primary" style="width:100%">Создать аккаунт</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3>Вход</h3>
+            <form id="login">
+              <div class="field"><label>Email</label><input name="email" type="email" placeholder="you@example.com" required></div>
+              <div class="field"><label>Пароль</label><input name="password" type="password" placeholder="Пароль" required></div>
+              <button class="btn btn-primary" style="width:100%">Войти</button>
+            </form>
+            <div style="display:flex;gap:8px;margin-top:10px"><button id="logout" class="btn btn-secondary" style="flex:1">Выйти</button><button id="refresh" class="btn btn-secondary" style="flex:1">Мой кабинет</button></div>
+            <p><a class="muted" href="/reset-password.html">Забыли пароль?</a></p>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Мои языки</h3>
+          <p class="muted">Предпочтения интерфейса, озвучки и субтитров сохраняются в аккаунте.</p>
+          <div class="auth-grid">
+            <div class="field"><label>Интерфейс</label><select id="interface"></select></div>
+            <div class="field"><label>Озвучка</label><select id="audio"></select></div>
+            <div class="field"><label>Субтитры</label><select id="subtitles"></select></div>
+            <div style="display:flex;align-items:end"><button id="saveLanguages" class="btn btn-primary" style="width:100%">Сохранить языки</button></div>
+          </div>
+        </div>
+        <div class="account-output" id="result">Войдите или зарегистрируйтесь.</div>
+      </div>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section-head"><div><h2>Тарифы</h2><p>Оплата подключается отдельно</p></div></div>
+        <div class="plans">
+          <article class="plan"><span class="tag green">FREE</span><div class="plan-price" style="margin-top:12px">Бесплатно</div><ul><li>480p без рекламы</li><li>1080p с рекламой</li><li>Доступный лицензированный каталог</li></ul></article>
+          <article class="plan featured"><span class="tag">VIP ✦</span><div class="plan-price" style="margin-top:12px">Скоро</div><ul><li>До 1080p Full HD</li><li>Без рекламы</li><li>Лицензированные премьеры по договору</li><li>Доступные языковые дорожки</li></ul><button class="btn btn-primary" disabled style="opacity:.55;width:100%">Оплата не подключена</button></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div class="brand"><span class="brand-mark">✦</span><span>AnimeStar</span></div><p>Локальный MVP · Реальные видео появляются только после получения прав</p></div></footer>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js" defer></script>
+  <script>
+    const languages=[["ar","العربية"],["bg","Български"],["bn","বাংলা"],["cs","Čeština"],["da","Dansk"],["de","Deutsch"],["el","Ελληνικά"],["en","English"],["es","Español"],["et","Eesti"],["fa","فارسی"],["fi","Suomi"],["fr","Français"],["he","עברית"],["hi","हिन्दी"],["hr","Hrvatski"],["hu","Magyar"],["id","Bahasa Indonesia"],["it","Italiano"],["ja","日本語"],["ko","한국어"],["lt","Lietuvių"],["lv","Latviešu"],["ms","Bahasa Melayu"],["nl","Nederlands"],["no","Norsk"],["pl","Polski"],["pt","Português"],["ro","Română"],["ru","Русский"],["sk","Slovenčina"],["sl","Slovenščina"],["sr","Српски"],["sv","Svenska"],["th","ไทย"],["tr","Türkçe"],["uk","Українська"],["ur","اردو"],["vi","Tiếng Việt"],["zh","中文"]];
+    const $=s=>document.querySelector(s),out=$('#result');
+    const interfaceEl=$('#interface'),audioEl=$('#audio'),subEl=$('#subtitles');
+    for(const id of ['interface','audio','subtitles']){$('#'+id).innerHTML=languages.map(([v,n])=>`<option value="${v}">${n}</option>`).join('');$('#'+id).value='ru'}
+    async function api(url,opts={}){const r=await fetch(url,{...opts,headers:{'Content-Type':'application/json',...(opts.headers||{})}});let d={};try{d=await r.json()}catch{}if(!r.ok)throw new Error(d.error||`Ошибка ${r.status}`);return d}
+    function formData(f){return Object.fromEntries(new FormData(f).entries())}
+    function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+    function show(d){out.textContent=JSON.stringify(d,null,2);if(d.user?.languages){interfaceEl.value=d.user.languages.interface||'ru';audioEl.value=d.user.languages.audio||'ru';subEl.value=d.user.languages.subtitles||'ru'}}
+    function toast(text){const el=$('#toast');el.textContent=text;el.classList.add('show');clearTimeout(el._timer);el._timer=setTimeout(()=>el.classList.remove('show'),3200)}
+    $('#register').onsubmit=async e=>{e.preventDefault();try{show(await api('/api/register',{method:'POST',body:JSON.stringify(formData(e.target))}));toast('Аккаунт создан')}catch(e){out.textContent=e.message}};
+    $('#login').onsubmit=async e=>{e.preventDefault();try{show(await api('/api/login',{method:'POST',body:JSON.stringify(formData(e.target))}));toast('Вход выполнен')}catch(e){out.textContent=e.message}};
+    $('#logout').onclick=async()=>{try{await api('/api/logout',{method:'POST'});out.textContent='Вы вышли.';toast('Сессия завершена')}catch(e){out.textContent=e.message}};
+    $('#refresh').onclick=async()=>{try{show(await api('/api/me'))}catch(e){out.textContent=e.message}};
+    $('#saveLanguages').onclick=async()=>{try{show(await api('/api/preferences/languages',{method:'PATCH',body:JSON.stringify({interface:interfaceEl.value,audio:audioEl.value,subtitles:subEl.value})}));toast('Языки сохранены')}catch(e){out.textContent=e.message}};
+
+    async function loadFeatured(){
+      const box=$('#featuredCatalog');
+      try{
+        const d=await api('/api/catalog/featured');
+        box.innerHTML=d.results.map(a=>`<article class="card catalog-card"><div class="poster"><img src="${escapeHtml(a.cover||'')}" alt="${escapeHtml(a.title)}"></div><div class="card-body"><h3>${escapeHtml(a.title)}</h3><p class="meta">${escapeHtml((a.genres||[]).join(' · '))} · ${a.year||''}</p><p class="description">${escapeHtml(a.description||'Описание недоступно')}</p><a class="muted" href="${escapeHtml(a.metadataUrl)}" target="_blank" rel="noopener">Подробнее →</a></div></article>`).join('');
+      }catch(e){box.innerHTML=`<article class="card"><div class="card-body muted">${escapeHtml(e.message)}</div></article>`}
+    }
+    $('#catalogSearch').onsubmit=async e=>{
+      e.preventDefault();
+      const box=$('#catalogResults');
+      box.innerHTML='<article class="card"><div class="card-body muted">Ищем…</div></article>';
+      try{
+        const d=await api('/api/catalog/search?q='+encodeURIComponent(new FormData(e.target).get('q')));
+        box.innerHTML=d.results.map(a=>`<article class="card catalog-card"><div class="poster"><img src="${escapeHtml(a.cover||'')}" alt="${escapeHtml(a.title)}"></div><div class="card-body"><h3>${escapeHtml(a.title)}</h3><p class="meta">${escapeHtml((a.genres||[]).join(' · '))} · ${a.year||''}</p><p class="description">${escapeHtml(a.description||'Описание недоступно')}</p><p class="muted">${a.videoAvailable?'Видео доступно':'Лицензированный поток не подключён'}</p></div></article>`).join('')||'<article class="card"><div class="card-body muted">Ничего не найдено</div></article>';
+      }catch(e){box.innerHTML=`<article class="card"><div class="card-body muted">${escapeHtml(e.message)}</div></article>`}
+    };
+
+    let activeHls=null;
+    const video=$('#videoPlayer');
+    async function loadComments(id){
+      const box=$('#comments-'+id);
+      if(!box)return;
+      try{
+        const d=await api('/api/catalog/'+id+'/comments');
+        box.innerHTML=d.comments.map(c=>`<div class="comment"><div class="comment-meta">${escapeHtml(c.author)} · ${escapeHtml(c.createdAt)}</div><div>${escapeHtml(c.body).replace(/\n/g,'<br>')}</div></div>`).join('')||'<span class="muted">Комментариев пока нет</span>';
+      }catch(e){box.textContent=e.message}
+    }
+    async function loadLicensedCatalog(){
+      const box=$('#licensedCatalog');
+      try{
+        const d=await api('/api/catalog');
+        box.innerHTML=d.items.map(x=>`<article class="card catalog-card"><div class="poster"><img src="${escapeHtml(x.cover||'')}" alt="${escapeHtml(x.title)}"></div><div class="card-body"><h3>${escapeHtml(x.title)}</h3><p class="meta">${escapeHtml((x.genres||[]).join(' · '))}</p>${x.earlyAccess?'<span class="tag early">VIP Early Access</span>':''}<p class="muted">До ${x.maxResolution}p</p><button class="btn btn-primary btn-small" data-play="${x.id}" style="width:100%">Смотреть</button><div class="comment-box"><h4>Комментарии</h4><div id="comments-${x.id}" class="comment-list"><span class="muted">Загрузка…</span></div><form data-comment-form="${x.id}"><textarea name="body" maxlength="1000" placeholder="Комментарий до 1000 символов" required></textarea><button class="btn btn-secondary btn-small" style="width:100%;margin-top:8px">Отправить</button></form></div></div></article>`).join('')||'<article class="card"><div class="card-body muted">Пока нет опубликованных лицензированных серий</div></article>';
+        for(const el of box.querySelectorAll('[data-comment-form]'))loadComments(el.dataset.commentForm);
+      }catch(e){box.innerHTML=`<article class="card"><div class="card-body muted">${escapeHtml(e.message)}</div></article>`}
+    }
+    $('#licensedCatalog').addEventListener('submit',async e=>{
+      const form=e.target.closest('[data-comment-form]');
+      if(!form)return;
+      e.preventDefault();
+      const id=form.dataset.commentForm,body=new FormData(form).get('body');
+      try{await api('/api/catalog/'+id+'/comments',{method:'POST',body:JSON.stringify({body})});form.reset();await loadComments(id);toast('Комментарий опубликован')}catch(e){out.textContent=e.message}
+    });
+    async function playLicensed(id){
+      try{
+        const d=await api('/api/catalog/'+id+'/playback?resolution='+$('#playbackQuality').value);
+        $('#playerTitle').textContent=d.title;
+        $('#playerHint').textContent=d.earlyAccess?'Ранний VIP-доступ к премьере':'Лицензированный просмотр';
+        $('#qualityInfo').textContent='Выбрано до '+d.selectedResolution+'p';
+        $('#freeAdSlot').classList.toggle('hidden',!d.adsAllowed);
+        $('#freeAdSlot').textContent=d.adsAllowed?'Реклама FREE 1080p подключается отдельно по договору':'';
+        $('#closePlayer').classList.remove('hidden');
+        if(activeHls){activeHls.destroy();activeHls=null}
+        video.pause();video.removeAttribute('src');video.load();
+        if(d.streamUrl.includes('.m3u8')&&window.Hls&&Hls.isSupported()){
+          activeHls=new Hls({enableWorker:true,lowLatencyMode:true});
+          activeHls.loadSource(d.streamUrl);activeHls.attachMedia(video);
+          activeHls.on(Hls.Events.MANIFEST_PARSED,()=>video.play().catch(()=>{}));
+          activeHls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)$('#playerHint').textContent='Не удалось загрузить поток'});
+        }else if(video.canPlayType('application/vnd.apple.mpegurl'))video.src=d.streamUrl;
+        else video.src=d.streamUrl;
+        $('#player').scrollIntoView({behavior:'smooth'});
+        await video.play().catch(()=>{});
+      }catch(e){$('#playerHint').textContent=e.message;$('#player').scrollIntoView({behavior:'smooth'})}
+    }
+    $('#licensedCatalog').onclick=e=>{const b=e.target.closest('[data-play]');if(b)playLicensed(b.dataset.play)};
+    $('#closePlayer').onclick=()=>{video.pause();video.removeAttribute('src');video.load();if(activeHls){activeHls.destroy();activeHls=null}$('#playerTitle').textContent='Плеер AnimeStar';$('#playerHint').textContent='Выберите доступную серию в каталоге';$('#closePlayer').classList.add('hidden')};
+
+    loadFeatured();
+    loadLicensedCatalog();
+  </script>
+</body>
+</html>
